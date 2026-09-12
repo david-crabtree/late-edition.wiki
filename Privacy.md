@@ -26,7 +26,7 @@ them from `fonts.googleapis.com` rather than shipping them. That request carries
 address to Google the way any web page request would, and it happens whether or not you ever
 run an edition. It is the one piece of traffic here that is not doing work you asked for, and
 it should be self-hosted. Tracked as
-[an issue](https://github.com/david-crabtree/late-edition/issues).
+[issue #1](https://github.com/david-crabtree/late-edition/issues/1).
 
 That is the complete list.
 
