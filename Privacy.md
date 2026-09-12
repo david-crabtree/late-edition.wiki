@@ -21,6 +21,13 @@ key is read from an environment variable at the moment it is used.
 no payload, nothing that says who asked. Turn it off with `updates.enabled: false` in
 `le-config.json`, which disables the check as well as the download.
 
+**4. Google Fonts, when the window opens.** The interface uses three typefaces, and it loads
+them from `fonts.googleapis.com` rather than shipping them. That request carries your IP
+address to Google the way any web page request would, and it happens whether or not you ever
+run an edition. It is the one piece of traffic here that is not doing work you asked for, and
+it should be self-hosted. Tracked as
+[an issue](https://github.com/david-crabtree/late-edition/issues).
+
 That is the complete list.
 
 ## What stays on disk
