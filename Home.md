@@ -1,4 +1,4 @@
-# Late Edition
+![Late Edition, a newsroom on your desktop staffed by the agents you already pay for](https://raw.githubusercontent.com/david-crabtree/late-edition/main/docs/media/social-preview.png)
 
 **A noir newsroom on your desktop that turns the AI agents you already pay for into a daily paper.**
 
@@ -9,10 +9,9 @@ footnotes that point at real sources.
 
 Late Edition runs no AI of its own. Every desk is handed to an agent already installed and
 signed into on your machine, so an edition costs you nothing you were not already paying.
-Nothing leaves your computer except to the sources you chose and the agent you already
-signed into.
-
-![The newsroom](https://raw.githubusercontent.com/david-crabtree/late-edition/main/docs/media/newsroom.png)
+It talks to the sources you chose, the agent you already signed into, and GitHub once a day
+to ask whether there is a newer version. [Privacy](Privacy) has the complete list and what
+each one carries.
 
 ## Start here
 
