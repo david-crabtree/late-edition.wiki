@@ -7,7 +7,7 @@ researcher is digging, Ruth is at her desk typing. When the editor is choosing b
 angles, the camera is on the Chief's office. When a story is spiked, you watch it happen.
 If you want to know what the paper is doing, you look at the room.
 
-![An edition being filed](https://raw.githubusercontent.com/david-crabtree/late-edition/main/docs/media/the-floor-working.gif)
+![Fifteen seconds of an edition, at the speed the floor moves](https://raw.githubusercontent.com/david-crabtree/late-edition/main/docs/media/floor-realtime.gif)
 
 ## The art
 
