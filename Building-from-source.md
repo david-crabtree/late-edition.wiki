@@ -71,7 +71,9 @@ and
 
 ## The licence
 
-Apache 2.0 **with the Commons Clause**. Free to use anywhere, including at work. Nobody may
-sell it, host it for a fee, or build a paid product on it. That makes it source-available
-rather than OSI open source, and it is a deliberate choice with a known cost: free
-code-signing programmes require an OSI-approved licence, so the builds ship unsigned.
+GNU Affero General Public License, version 3, since 13 September 2026. Free to use anywhere,
+including at work. Anyone who distributes it or hosts it for other people must give them the
+complete source under the same terms, so there is no version of it that can be sold which the
+buyer cannot download for free. The name and the characters are trademarks and stay with the
+project, so a fork needs its own masthead. It was Apache 2.0 with the Commons Clause before
+that; the reasoning for the change is DR.5 in `docs/decisions.md`.

@@ -11,10 +11,10 @@
 
 ## Nothing is code-signed
 
-Free code-signing programmes require an OSI-approved open source licence. Late Edition is
-Apache 2.0 **with the Commons Clause**, which is source-available rather than open source,
-so it does not qualify. Paid certificates cost more per year than this project costs to run.
-So the builds are unsigned, and here is exactly what that looks like.
+Not yet. Late Edition became AGPL-3.0 on 13 September 2026, which qualifies it for SignPath
+Foundation's free code signing for open source, and that application is the maintainer's
+next job. Until it is approved the builds are unsigned, and here is exactly what that looks
+like.
 
 ### Windows
 

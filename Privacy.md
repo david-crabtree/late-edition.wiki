@@ -17,16 +17,17 @@ terms are, they apply, because it is that agent making the call. Late Edition ne
 your password, your token or your key, and never stores one. For the direct API provider the
 key is read from an environment variable at the moment it is used.
 
-**3. GitHub, once a day, to ask what the latest release tag is.** No account, no identifier,
-no payload, nothing that says who asked. Turn it off with `updates.enabled: false` in
-`le-config.json`, which disables the check as well as the download.
+**3. GitHub, once a day, to ask what the latest release is.** On Windows and Linux the
+installer is then fetched from the same release page and held until you say install; on
+macOS you are told and sent to the page. No account, no identifier, no payload, nothing
+that says who asked. Turn it off with `updates.enabled: false` in `le-config.json`, which
+disables the check as well as the download.
 
-**4. Google Fonts, when the window opens.** The interface uses three typefaces, and it loads
-them from `fonts.googleapis.com` rather than shipping them. That request carries your IP
-address to Google the way any web page request would, and it happens whether or not you ever
-run an edition. It is the one piece of traffic here that is not doing work you asked for, and
-it should be self-hosted. Tracked as
-[issue #1](https://github.com/david-crabtree/late-edition/issues/1).
+**That was four until v0.2.0.** Versions 0.1.x loaded the interface's three typefaces
+from Google Fonts when the window opened, which sent your IP address to Google whether or
+not you ever ran an edition. From v0.2.0 the fonts ship inside the app and the interface
+is forbidden by its own content security policy from loading anything from the network.
+The history is [issue #1](https://github.com/david-crabtree/late-edition/issues/1).
 
 That is the complete list.
 
